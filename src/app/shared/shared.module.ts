@@ -1,7 +1,7 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { HttpClientModule } from '@angular/common/http';
-import { HeroService } from './services/hero.service';
+import { AnimeCharacterService } from './services/animeCharacter.service';
 import { MissionService } from './services/mission.service';
 
 @NgModule({
@@ -11,7 +11,7 @@ import { MissionService } from './services/mission.service';
   ],
   declarations: [],
   providers: [
-    HeroService,
+    AnimeCharacterService,
     MissionService
   ]
 })

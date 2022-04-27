@@ -8,11 +8,11 @@ const routes: Routes = [
   },
   {
     path: 'heroes',
-    loadChildren: () => import('./hero/hero.module').then(m => m.HeroModule)
+    loadChildren: () => import('./animeCharacter/animeCharacter.module').then(m => m.AnimeCharacterModule)
   },
   {
     path: '',
-    redirectTo: 'heroes',
+    redirectTo: 'animeCharacters',
     pathMatch: 'full'
   }
 ];

@@ -1,4 +1,4 @@
-import {Hero} from '../hero/hero.interface';
+import { AnimeCharacter } from '../animeCharacter/animeCharacter.interface';
 
 export interface Mission {
   id?: number;

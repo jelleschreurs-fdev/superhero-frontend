@@ -1,0 +1,34 @@
+<div *ngIf="animeCharacter" class="card">
+  <div class="card-body">
+    <h5 class="card-title">AnimeCharacter Name: {{ animeCharacter.animeCharacterName }}</h5>
+
+    <div class="hero-info">
+      <p class="card-text">First Name: {{ animeCharacter.firstName }}</p>
+      <p class="card-text">Last Name: {{ animeCharacter.lastName }}</p>
+    </div>
+
+    <div class="animeCharacter-missions">
+      <p>Missions:</p>
+      <div [ngSwitch]="isMission">
+        <a (click)="isMission = !isMission" class="btn btn-primary" *ngSwitchCase="false">+</a>
+
+       <div *ngSwitchCase="true">
+          <input type="text" list="missions" [(ngModel)]="selectedOption">
+          <datalist id="missions">
+            <option *ngFor="let m of missions">{{m.missionName}}</option>
+          </datalist>
+          <button id="add-mission-button" class="btn btn-primary" (click)="addMissionToAnimeCharacter()">Add Mission</button>
+      </div>
+
+
+      <ul *ngFor="let mission of animeCharacter.missions">
+        <li>{{ mission.missionName }}</li>
+      </ul>
+    </div>
+  </div>
+  <div>
+    <button type="button" class="btn btn-danger" (click)="deleteAnimeCharacter()">Delete animeCharacter</button>
+    <button style="margin-left: 10px;" type="button" class="btn btn-info" (click)="editAnimeCharacter()">Edit animeCharacter</button>
+  </div>
+
+</div>

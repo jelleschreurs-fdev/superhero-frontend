@@ -10,12 +10,12 @@
     <div class="hero-missions">
       <p>Heroes:</p>
       <div>
-      <ul *ngFor="let hero of mission.superheroes">
-        <li>{{ hero.superheroName }}</li>
+      <ul *ngFor="let hero of mission.animeCharacters">
+        <li>{{ hero.animeCharacterName }}</li>
       </ul>
     </div>
   </div>
-  
+
   <div>
     <button type="button" class="btn btn-danger" (click)="deleteMission()">Delete Mission</button>
     <button style="margin-left: 10px;" type="button" class="btn btn-info" (click)="editMission()">Edit Mission</button>

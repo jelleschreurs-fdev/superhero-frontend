@@ -1,0 +1,19 @@
+<h2>New animeCharacter</h2>
+
+<form [formGroup]="animeCharacterForm" (ngSubmit)="addAnimeCharacter()">
+  <div class="mb-3 form-group">
+    <input formControlName="firstName" class="form-control" type="text" placeholder="First Name">
+  </div>
+
+  <div class="mb-3 form-group">
+    <input formControlName="lastName" class="form-control" type="text" placeholder="Last Name">
+  </div>
+
+  <div class="mb-3 form-group">
+    <input formControlName="animeCharacterName" class="form-control" type="text" placeholder="animeCharacter Name">
+  </div>
+
+  <div>
+    <button class="btn btn-primary" type="submit" [disabled]="!animeCharacterForm.valid">Add</button>
+  </div>
+</form>

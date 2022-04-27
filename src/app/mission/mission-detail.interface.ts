@@ -1,6 +1,6 @@
-import {Hero} from '../hero/hero.interface';
+import {AnimeCharacter} from '../animeCharacter/animeCharacter.interface';
 import {Mission} from './mission.interface';
 
 export interface MissionDetail extends Mission{
-  superheroes?: Hero[];
+  animeCharacters?: AnimeCharacter[];
 }

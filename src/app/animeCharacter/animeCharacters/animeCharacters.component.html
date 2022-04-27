@@ -1,0 +1,11 @@
+<div class="add-button">
+    <button type="button" class="btn btn-light" (click)="addAnimeCharacter()">Add animeCharacter</button>
+</div>
+
+<div *ngFor="let animeCharacter of animeCharacters" class="card-list">
+ <div class="card" [routerLink]="animeCharacter.id? animeCharacter.id.toString() : ''">
+  <div class="card-body">
+      <h5 class="card-title">{{ animeCharacter.animeCharacterName }}</h5>
+    </div>
+  </div>
+</div>
